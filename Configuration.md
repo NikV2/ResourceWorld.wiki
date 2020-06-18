@@ -156,6 +156,8 @@ end_world:
 teleport:
   settings:
   # Teleport Settings
+  # If you're running Paper, Leave this on for Asynchronous Teleportation
+    async: true
   # When a player uses the Teleport command, The plugin automatically checks and ensures that the player
   # Is going to get Teleported to a Safe Location, I would suggest putting a Medium - High Cooldown interval.
   # (Interval is in Seconds, So by default: 1 Minute)
@@ -180,9 +182,6 @@ teleport:
       # I wouldn't suggest setting these values higher than the default ones
       volume: 1
       pitch: 1
-    unsafe_blocks:
-    - lava
-    - water
 disabled_commands:
   enabled: false
   # Commands listed below will be Disabled if they're executed inside the Resource World.
