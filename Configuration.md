@@ -64,6 +64,7 @@ world:
     # Would you like specific Blocks to regenerate after being broken by a player?
     block_regeneration:
       enabled: true
+      prevent_placing: true
       # Delay is in Minutes
       regeneration_delay: 30
       blocks:
@@ -115,6 +116,7 @@ nether_world:
       max_monsters: 35
     block_regeneration:
       enabled: false
+      prevent_placing: true
       regeneration_delay: 30
       blocks:
       - NETHER_QUARTZ_ORE
