@@ -133,6 +133,19 @@ world:
     - title @p title {\"text\":\"The Resource World\",\"color\":\"green\"}
     - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
+  # Disabled Commands Settings
+  disabled_commands:
+
+    # Should we enable this?
+    enabled: false
+
+    # Commands listed below will be Disabled if they're executed inside this World
+    commands:
+    - /sethome
+    - /claim
+    - /setwarp
+    - /tpahere
+
 # Nether Settings
 nether:
 
@@ -217,6 +230,19 @@ nether:
     - title @p title {\"text\":\"The Resource Nether\",\"color\":\"green\"}
     - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
+  # Disabled Commands Settings
+  disabled_commands:
+
+    # Should we enable this?
+    enabled: false
+
+    # Commands listed below will be Disabled if they're executed inside this World
+    commands:
+    - /sethome
+    - /claim
+    - /setwarp
+    - /tpahere
+
 # End Settings
 end:
 
@@ -298,6 +324,19 @@ end:
     - title @p title {\"text\":\"The Resource End\",\"color\":\"green\"}
     - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
+  # Disabled Commands Settings
+  disabled_commands:
+
+    # Should we enable this?
+    enabled: false
+
+    # Commands listed below will be Disabled if they're executed inside this World
+    commands:
+    - /sethome
+    - /claim
+    - /setwarp
+    - /tpahere
+
 # Teleport Settings
 teleport_settings:
 
@@ -334,17 +373,4 @@ teleport_settings:
     # You should pick a sound that exists on your server's version API
     # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
     sound: ENTITY_ENDERMAN_TELEPORT
-
-# Disabled Commands Settings
-disabled_commands:
-
-  # Should we enable this?
-  enabled: false
-
-  # Commands listed below will be Disabled if they're executed inside the Resource World
-  commands:
-  - /sethome
-  - /claim
-  - /setwarp
-  - /tpahere
 ```
