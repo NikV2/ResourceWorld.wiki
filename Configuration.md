@@ -20,6 +20,9 @@ settings:
   # If a player quits inside a resource world, Should we teleport him to spawn?
   teleport_to_spawn_on_quit: true
 
+  # The /resource spawn command cooldown (Interval in seconds)
+  spawn_cooldown: 30
+
   # Discord integration settings
   discord:
 
@@ -164,8 +167,11 @@ nether:
     # Makes Portal Location Behavior work simularly to the Vanilla one
     vanilla_portal_ratio: true
 
-    # If you're running 1.8 - 1.13 You should put the world where you wan't your players to be teleported to After they enter a Nether Portal inside the Nether. (Ignore if you're running 1.14 +)
+    # The world where you wan't your players to be teleported to After they enter a Nether Portal inside the Nether.
     portal_world: world
+
+    # If false, When a player enters a nether portal from any world, He is going to be teleported to the Resource Nether. If true, He will only be able to get to the Resource Nether if he enters a portal from the Resource World
+    only_resource: true
 
   # Available World Types: NORMAL , FLAT , LARGE_BIOMES , AMPLIFIED
   world_type: NORMAL
@@ -258,8 +264,11 @@ end:
     # Would you like to sync your portals with the Resource Worlds? For example if a player goes into a Nether Portal he'll get to the Nether Resource World instead of the default one
     override: false
 
-    # If you're running 1.8 - 1.13 You should put the world where you wan't your players to be teleported to After they enter a Nether Portal inside the Nether. (Ignore if you're running 1.14 +)
+    # The world where you wan't your players to be teleported to After they enter a End Portal inside the End.
     portal_world: world
+
+    # If false, When a player enters a end portal from any world, He is going to be teleported to the Resource End. If true, He will only be able to get to the Resource End if he enters a portal from the Resource World
+    only_resource: true
 
   # Available World Types: NORMAL , FLAT , LARGE_BIOMES , AMPLIFIED
   world_type: NORMAL
