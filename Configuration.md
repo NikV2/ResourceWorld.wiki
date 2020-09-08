@@ -133,8 +133,8 @@ world:
 
     # Commands listed below will be executed upon reset
     commands:
-    - title @p title {\"text\":\"The Resource World\",\"color\":\"green\"}
-    - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
+      - title @p title {\"text\":\"The Resource World\",\"color\":\"green\"}
+      - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
   # Disabled Commands Settings
   disabled_commands:
@@ -144,10 +144,10 @@ world:
 
     # Commands listed below will be Disabled if they're executed inside this World
     commands:
-    - /sethome
-    - /claim
-    - /setwarp
-    - /tpahere
+      - /sethome
+      - /claim
+      - /setwarp
+      - /tpahere
 
 # Nether Settings
 nether:
@@ -233,8 +233,8 @@ nether:
 
     # Commands listed below will be executed upon reset
     commands:
-    - title @p title {\"text\":\"The Resource Nether\",\"color\":\"green\"}
-    - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
+      - title @p title {\"text\":\"The Resource Nether\",\"color\":\"green\"}
+      - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
   # Disabled Commands Settings
   disabled_commands:
@@ -244,10 +244,10 @@ nether:
 
     # Commands listed below will be Disabled if they're executed inside this World
     commands:
-    - /sethome
-    - /claim
-    - /setwarp
-    - /tpahere
+      - /sethome
+      - /claim
+      - /setwarp
+      - /tpahere
 
 # End Settings
 end:
@@ -330,8 +330,8 @@ end:
 
     # Commands listed below will be executed upon reset
     commands:
-    - title @p title {\"text\":\"The Resource End\",\"color\":\"green\"}
-    - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
+      - title @p title {\"text\":\"The Resource End\",\"color\":\"green\"}
+      - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
   # Disabled Commands Settings
   disabled_commands:
@@ -341,13 +341,16 @@ end:
 
     # Commands listed below will be Disabled if they're executed inside this World
     commands:
-    - /sethome
-    - /claim
-    - /setwarp
-    - /tpahere
+      - /sethome
+      - /claim
+      - /setwarp
+      - /tpahere
 
 # Teleport Settings
 teleport_settings:
+
+  # The price needed for a player to Teleport to a Resource World (Requires Vault)
+  price: 100
 
   # If you're running Paper, Leave this enabled for Asynchronous Teleportation
   async: true
