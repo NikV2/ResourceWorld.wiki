@@ -133,8 +133,8 @@ world:
 
     # Commands listed below will be executed upon reset
     commands:
-      - title @p title {\"text\":\"The Resource World\",\"color\":\"green\"}
-      - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
+    - title @p title {\"text\":\"The Resource World\",\"color\":\"green\"}
+    - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
   # Disabled Commands Settings
   disabled_commands:
@@ -144,10 +144,10 @@ world:
 
     # Commands listed below will be Disabled if they're executed inside this World
     commands:
-      - /sethome
-      - /claim
-      - /setwarp
-      - /tpahere
+    - /sethome
+    - /claim
+    - /setwarp
+    - /tpahere
 
 # Nether Settings
 nether:
@@ -233,8 +233,8 @@ nether:
 
     # Commands listed below will be executed upon reset
     commands:
-      - title @p title {\"text\":\"The Resource Nether\",\"color\":\"green\"}
-      - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
+    - title @p title {\"text\":\"The Resource Nether\",\"color\":\"green\"}
+    - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
   # Disabled Commands Settings
   disabled_commands:
@@ -244,10 +244,10 @@ nether:
 
     # Commands listed below will be Disabled if they're executed inside this World
     commands:
-      - /sethome
-      - /claim
-      - /setwarp
-      - /tpahere
+    - /sethome
+    - /claim
+    - /setwarp
+    - /tpahere
 
 # End Settings
 end:
@@ -330,8 +330,8 @@ end:
 
     # Commands listed below will be executed upon reset
     commands:
-      - title @p title {\"text\":\"The Resource End\",\"color\":\"green\"}
-      - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
+    - title @p title {\"text\":\"The Resource End\",\"color\":\"green\"}
+    - title @p subtitle {\"text\":\"Has been Reset!\",\"color\":\"green\"}
 
   # Disabled Commands Settings
   disabled_commands:
@@ -341,10 +341,10 @@ end:
 
     # Commands listed below will be Disabled if they're executed inside this World
     commands:
-      - /sethome
-      - /claim
-      - /setwarp
-      - /tpahere
+    - /sethome
+    - /claim
+    - /setwarp
+    - /tpahere
 
 # Teleport Settings
 teleport_settings:
@@ -361,8 +361,17 @@ teleport_settings:
   # The delay between Teleportations
   delay: 3
 
-  # The maximum X, Z The player will be teleported, DO NOT Set this value higher than your World Border
-  max_teleport_range: 800
+  # The maximum X, Z The player will be teleported in the Resource World
+  # DO NOT Set this value higher than your World Border
+  world_max_teleport_range: 800
+
+  # The maximum X, Z The player will be teleported in the Resource Nether
+  # DO NOT Set this value higher than your World Border
+  nether_max_teleport_range: 800
+
+  # The maximum X, Z The player will be teleported in the Resource End
+  # DO NOT Set this value higher than your World Border
+  end_max_teleport_range: 800
 
   # Effect Properties
   effects:
