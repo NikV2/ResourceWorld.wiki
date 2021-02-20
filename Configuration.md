@@ -119,12 +119,6 @@ world:
   # Should we disable Entity Spawning?
   disable_entity_spawning: false
 
-  # Entity Spawning Properties, Higher values = More mobs.
-  entities:
-    max_animals: 45
-    max_monsters: 35
-    max_ambient_entities: 5
-
   # Execute specific commands after the world generates
   commands_after_reset:
 
@@ -221,10 +215,6 @@ nether:
   # Should we disable Entity Spawning?
   disable_entity_spawning: false
 
-  # Entity Spawning Properties, Higher values = More mobs.
-  entities:
-    max_monsters: 35
-
   # Execute specific commands after the world generates
   commands_after_reset:
 
@@ -317,10 +307,6 @@ end:
 
   # Should we disable Entity Spawning?
   disable_entity_spawning: false
-
-  # Entity Spawning Properties, Higher values = More mobs.
-  entities:
-    max_monsters: 35
 
   # Execute specific commands after the world generates
   commands_after_reset:
